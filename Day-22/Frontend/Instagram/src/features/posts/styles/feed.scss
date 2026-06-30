@@ -1,0 +1,80 @@
+.feed-page{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+   
+
+    .feed{
+       max-width: 300px;
+       width: 100%;
+
+       .posts{
+        width: 100%;
+        display: flex;
+        flex-direction: column;
+        gap: 0.1rem;
+    }
+    .post{
+        width: 100%;
+        display: flex;
+        background-color: rgb(44, 44, 44);
+        flex-direction: column;
+        gap: 0.5rem;
+        padding-inline: 0.5rem;
+        padding-block: 0.5rem;
+
+
+
+        .user{
+            display: flex;
+            gap:0.5rem;
+            align-items: center;
+
+            .img-wrapper{
+                border-radius: 50%;
+                display: flex;
+                justify-content: center;
+                align-items: center;
+                border: 2px solid rgba(255, 0, 0, 0);
+                background: conic-gradient(from 40deg ,rgb(245, 108, 131) ,rgb(234, 0, 255) ,rgb(188, 88, 255),rgb(255, 95, 122))border-box ;
+            img{
+                width: 2.3rem;
+                aspect-ratio: 1/1;
+                border-radius: 50%;
+            }
+            }
+        }
+
+
+        .icons{
+         display: flex;
+         justify-content: space-between;
+         
+            .left{
+                display: flex;
+                align-items: center;
+                gap: 0.75rem;
+
+                .like{
+                    color: rgb(255, 0, 64);
+                }
+            }
+            svg{
+                width: 1rem;
+                aspect-ratio: 1/1;
+                color: white;
+            }
+            button{
+                background-color: transparent;
+                border: none;
+                outline: none;
+            }
+        }
+
+        img{
+            width: 100%;
+        }
+       }
+    }
+}

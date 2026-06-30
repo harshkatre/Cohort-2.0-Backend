@@ -1,0 +1,15 @@
+.nav-bar{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-inline: 1rem;
+    padding-block: 0.5rem;
+    position: absolute;
+    top: 0px;
+    position: fixed;
+}
+.buttons{
+    display: flex;
+    gap: 1rem;
+}
