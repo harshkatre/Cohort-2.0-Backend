@@ -24,7 +24,7 @@ export async function getMe(){
 
 export async function getAllUsers(){
     const response = await api.get("/all/users") 
-   return response.data
+   return response.data ;
 }
 
 export async function getAllFollowing(){
