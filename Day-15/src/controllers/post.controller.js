@@ -49,7 +49,7 @@ async function createpostController(req,res){
         post
     })
 
-}
+}  
 
 // Get Auth User Post
 async function getpostController(req,res){

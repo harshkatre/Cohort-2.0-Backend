@@ -24,7 +24,7 @@ const follow = () => {
 
    
    const changeButton = (e)=>{
-      e.target.innerHTML = e.target.innerHTML=="Follow"?"Following":"Follow" ;
+      e.target.innerHTML = e.target.innerHTML=="Follow"?"Following":"Follow";
    }
    const flw = async (name)=>{
       await handlefollow(name)  
